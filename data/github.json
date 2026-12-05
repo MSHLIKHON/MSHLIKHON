@@ -280,7 +280,7 @@
               }
             },
             {
-              "size": 54738,
+              "size": 56700,
               "node": {
                 "name": "JavaScript",
                 "color": "#f1e05a"
@@ -384,7 +384,7 @@
   },
   "contributionsCollection": {
     "contributionCalendar": {
-      "totalContributions": 368,
+      "totalContributions": 374,
       "weeks": [
         {
           "contributionDays": [
@@ -2440,6 +2440,16 @@
               "date": "2026-12-03",
               "contributionCount": 17,
               "color": "#30a14e"
+            },
+            {
+              "date": "2026-12-04",
+              "contributionCount": 6,
+              "color": "#9be9a8"
+            },
+            {
+              "date": "2026-12-05",
+              "contributionCount": 0,
+              "color": "#ebedf0"
             }
           ]
         }
