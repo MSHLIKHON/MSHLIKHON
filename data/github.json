@@ -273,7 +273,7 @@
         "languages": {
           "edges": [
             {
-              "size": 566518,
+              "size": 569580,
               "node": {
                 "name": "PHP",
                 "color": "#4F5D95"
@@ -384,47 +384,8 @@
   },
   "contributionsCollection": {
     "contributionCalendar": {
-      "totalContributions": 374,
+      "totalContributions": 381,
       "weeks": [
-        {
-          "contributionDays": [
-            {
-              "date": "2025-11-30",
-              "contributionCount": 0,
-              "color": "#ebedf0"
-            },
-            {
-              "date": "2025-12-01",
-              "contributionCount": 0,
-              "color": "#ebedf0"
-            },
-            {
-              "date": "2025-12-02",
-              "contributionCount": 0,
-              "color": "#ebedf0"
-            },
-            {
-              "date": "2025-12-03",
-              "contributionCount": 0,
-              "color": "#ebedf0"
-            },
-            {
-              "date": "2025-12-04",
-              "contributionCount": 0,
-              "color": "#ebedf0"
-            },
-            {
-              "date": "2025-12-05",
-              "contributionCount": 0,
-              "color": "#ebedf0"
-            },
-            {
-              "date": "2025-12-06",
-              "contributionCount": 0,
-              "color": "#ebedf0"
-            }
-          ]
-        },
         {
           "contributionDays": [
             {
@@ -2448,6 +2409,15 @@
             },
             {
               "date": "2026-12-05",
+              "contributionCount": 7,
+              "color": "#9be9a8"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-12-06",
               "contributionCount": 0,
               "color": "#ebedf0"
             }
