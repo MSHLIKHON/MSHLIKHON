@@ -91,28 +91,28 @@
         "languages": {
           "edges": [
             {
-              "size": 164463,
+              "size": 182376,
               "node": {
                 "name": "HTML",
                 "color": "#e34c26"
               }
             },
             {
-              "size": 113071,
+              "size": 131140,
               "node": {
                 "name": "CSS",
                 "color": "#663399"
               }
             },
             {
-              "size": 82408,
+              "size": 87352,
               "node": {
                 "name": "JavaScript",
                 "color": "#f1e05a"
               }
             },
             {
-              "size": 33529,
+              "size": 36393,
               "node": {
                 "name": "Python",
                 "color": "#3572A5"
@@ -273,28 +273,28 @@
         "languages": {
           "edges": [
             {
-              "size": 590884,
+              "size": 608082,
               "node": {
                 "name": "PHP",
                 "color": "#4F5D95"
               }
             },
             {
-              "size": 63340,
+              "size": 63595,
               "node": {
                 "name": "HTML",
                 "color": "#e34c26"
               }
             },
             {
-              "size": 56700,
+              "size": 57617,
               "node": {
                 "name": "JavaScript",
                 "color": "#f1e05a"
               }
             },
             {
-              "size": 39914,
+              "size": 53077,
               "node": {
                 "name": "CSS",
                 "color": "#663399"
@@ -384,7 +384,7 @@
   },
   "contributionsCollection": {
     "contributionCalendar": {
-      "totalContributions": 387,
+      "totalContributions": 397,
       "weeks": [
         {
           "contributionDays": [
@@ -2443,6 +2443,11 @@
             },
             {
               "date": "2026-12-11",
+              "contributionCount": 10,
+              "color": "#40c463"
+            },
+            {
+              "date": "2026-12-12",
               "contributionCount": 0,
               "color": "#ebedf0"
             }
