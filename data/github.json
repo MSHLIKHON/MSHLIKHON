@@ -7,7 +7,7 @@
     "totalCount": 3
   },
   "repositories": {
-    "totalCount": 11,
+    "totalCount": 10,
     "nodes": [
       {
         "name": "scenario-fetch",
@@ -91,28 +91,28 @@
         "languages": {
           "edges": [
             {
-              "size": 187565,
+              "size": 210869,
               "node": {
                 "name": "HTML",
                 "color": "#e34c26"
               }
             },
             {
-              "size": 134741,
+              "size": 167844,
               "node": {
                 "name": "CSS",
                 "color": "#663399"
               }
             },
             {
-              "size": 88409,
+              "size": 91012,
               "node": {
                 "name": "JavaScript",
                 "color": "#f1e05a"
               }
             },
             {
-              "size": 37409,
+              "size": 46119,
               "node": {
                 "name": "Python",
                 "color": "#3572A5"
@@ -214,48 +214,6 @@
               "node": {
                 "name": "HTML",
                 "color": "#e34c26"
-              }
-            }
-          ]
-        }
-      },
-      {
-        "name": "uiu-compass",
-        "url": "https://github.com/MSHLIKHON/uiu-compass",
-        "description": "Independent academic and financial planning for UIU students. Local-first React PWA.",
-        "isFork": false,
-        "stargazerCount": 0,
-        "primaryLanguage": {
-          "name": "HTML"
-        },
-        "languages": {
-          "edges": [
-            {
-              "size": 652880,
-              "node": {
-                "name": "HTML",
-                "color": "#e34c26"
-              }
-            },
-            {
-              "size": 310010,
-              "node": {
-                "name": "TypeScript",
-                "color": "#3178c6"
-              }
-            },
-            {
-              "size": 57243,
-              "node": {
-                "name": "CSS",
-                "color": "#663399"
-              }
-            },
-            {
-              "size": 8498,
-              "node": {
-                "name": "JavaScript",
-                "color": "#f1e05a"
               }
             }
           ]
@@ -384,7 +342,7 @@
   },
   "contributionsCollection": {
     "contributionCalendar": {
-      "totalContributions": 418,
+      "totalContributions": 419,
       "weeks": [
         {
           "contributionDays": [
@@ -2428,8 +2386,8 @@
             },
             {
               "date": "2026-12-22",
-              "contributionCount": 0,
-              "color": "#ebedf0"
+              "contributionCount": 1,
+              "color": "#9be9a8"
             }
           ]
         }
